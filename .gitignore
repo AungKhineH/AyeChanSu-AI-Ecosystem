@@ -1,0 +1,19 @@
+# Python environment
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Streamlit
+.streamlit/
+static/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Project Specific
+*.docx
+logo.png
